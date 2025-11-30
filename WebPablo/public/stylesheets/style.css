@@ -1,4 +1,4 @@
-/* ----------- Estilos Generales ----------- */
+/*Estilos Generales*/
 body {
   font-family: Arial, sans-serif;
   background: #fff;
@@ -8,7 +8,7 @@ h1, h2, h3 {
   margin: 0;
 }
 
-/* ----------- Header ----------- */
+/*Header*/
 header {
   background: #efefef;
   padding: 0 40px 0 12px;
@@ -45,13 +45,13 @@ nav .btn.black {
   border-color: #222;
 }
 
-/* ----------- Main Layout ----------- */
+/*Main Layout*/
 main {
   padding: 30px 0 40px 0;
   min-height: 66vh;
 }
 
-/* ----------- Página Login ----------- */
+/*Pagina Login*/
 .login-form {
   margin: 0 auto;
   background: #fff;
@@ -79,7 +79,7 @@ main {
   font-size: 17px;
 }
 
-/* ----------- Footer ----------- */
+/*Footer*/
 footer {
   background: none;
   text-align: center;
@@ -102,7 +102,7 @@ footer {
   margin-bottom: 9px;
 }
 
-/* ----------- Página Listado Películas ----------- */
+/*Pagina Listado Peliculas*/
 h1 {
   text-align: center;
   font-size: 43px;
@@ -169,7 +169,7 @@ h3 {
   margin-top: 6px;
 }
 
-/* ----------- Página Contacto ----------- */
+/*Pagina Contacto*/
 main > h2 {
   text-align: left;
   font-size: 25px;
@@ -193,7 +193,7 @@ form button {
   margin-top: 8px;
 }
 
-/* ----------- Diseño Responsive ----------- */
+/*Diseño Responsive*/
 @media (max-width: 820px) {
   .peliculas {
     grid-template-columns: 1fr;

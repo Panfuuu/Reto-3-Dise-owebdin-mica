@@ -15,7 +15,7 @@
       <a href="/contact" class="btn">Contacto</a>
 
       <% if (user) { %>
-        <a href="/peliculas" class="btn">Películas</a>
+        <a href="/peliculas" class="btn">Peliculas</a>
         <a href="/users/logout" class="btn black">Salir (<%= user.nombre %>)</a>
       <% } else { %>
         <a href="/login" class="btn black">Login</a>
@@ -25,10 +25,10 @@
 
   <main>
     <h2>Contacto</h2>
-    <p>Déjanos tu correo y un mensaje y te contestaremos lo antes posible.</p>
+    <p>Dejanos tu correo y un mensaje y te contestaremos lo antes posible.</p>
 
     <form action="#" method="post">
-      <label for="email">Correo electrónico</label>
+      <label for="email">Correo electronico</label>
       <input type="email" id="email" name="email" required>
 
       <label for="mensaje">Mensaje</label>

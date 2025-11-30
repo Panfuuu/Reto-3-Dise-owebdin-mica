@@ -11,7 +11,7 @@ router.post('/login', function(req, res) {
     return res.status(401).render('login', { error: 'Credenciales incorrectas' });
   }
 
-  // guardar usuario en sesión
+  // guardar usuario en sesion
   req.session.user = {
     username: user.username,
     nombre: user.nombre,
